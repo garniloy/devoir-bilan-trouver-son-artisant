@@ -1,0 +1,166 @@
+INSERT INTO Categories (nom) VALUES
+('Alimentation'),
+('Bâtiment'),
+('Fabrication'),
+('Services');
+
+-- Alimentation
+INSERT INTO Specialites (nom, id_categorie) VALUES
+('Boucher', 1),
+('Boulanger', 1),
+('Chocolatier', 1),
+('Traiteur', 1);
+
+-- Bâtiment
+INSERT INTO Specialites (nom, id_categorie) VALUES
+('Chauffagiste', 2),
+('Electricien', 2),
+('Menuisier', 2),
+('Plombier', 2),
+('Bijoutier', 3),
+('Couturier', 3),
+('Ferronier', 3),
+('Coiffeur', 4),
+('Fleuriste', 4),
+('Toiletteur', 4),
+('Webdesign', 4);
+
+INSERT INTO Artisans 
+(nom, note, localisation, description, email, site_web, image, id_specialite, top_artisan)
+VALUES
+
+('Boucherie Dumont', 4.5, 'Lyon',
+'Lorem ipsum dolor sit amet...',
+'boucherie.dumont@gmail.com',
+NULL,
+NULL,
+1,
+FALSE),
+
+('Au pain chaud', 4.8, 'Montélimar',
+'Lorem ipsum dolor sit amet...',
+'aiepainchaud@hotmail.com',
+NULL,
+NULL,
+2,
+TRUE),
+
+('Chocolaterie Labbé', 4.9, 'Lyon',
+'Lorem ipsum dolor sit amet...',
+'chocolaterie-labbe@gmail.com',
+'https://chocolaterie-labbe.fr',
+NULL,
+3,
+FALSE),
+
+('Traiteur Truchon', 4.1, 'Lyon',
+'Lorem ipsum dolor sit amet...',
+'contact@truchon-traiteur.fr',
+'https://truchon-traiteur.fr',
+NULL,
+4,
+FALSE),
+
+('Orville Salmons', 5.0, 'Evian',
+'Lorem ipsum dolor sit amet...',
+'o-salmons@live.com',
+NULL,
+NULL,
+5,
+TRUE),
+
+('Mont Blanc Electricité', 4.5, 'Chamonix',
+'Lorem ipsum dolor sit amet...',
+'contact@mont-blanc-electricite.com',
+'https://mont-blanc-electricite.com',
+NULL,
+6,
+FALSE),
+
+('Boutot & fils', 4.7, 'Bourg-en-bresse',
+'Lorem ipsum dolor sit amet...',
+'boutot-menuiserie@gmail.com',
+'https://boutot-menuiserie.com',
+NULL,
+7,
+FALSE),
+
+('Vallis Bellemare', 4.0, 'Vienne',
+'Lorem ipsum dolor sit amet...',
+'v.bellemare@gmail.com',
+'http://plomberie-bellemare.com',
+NULL,
+8,
+FALSE),
+
+('Claude Quinn', 4.2, 'Aix-les-bains',
+'Lorem ipsum dolor sit amet...',
+'claude.quinn@gmail.com',
+NULL,
+NULL,
+9,
+FALSE),
+
+('Amitée Lécuyer', 4.5, 'Annecy',
+'Lorem ipsum dolor sit amet...',
+'a.amitee@hotmail.com',
+'https://lecuyer-couture.com',
+NULL,
+10,
+FALSE),
+
+('Ernest Carignan', 5.0, 'Le Puy-en-Velay',
+'Lorem ipsum dolor sit amet...',
+'e-carignan@hotmail.com',
+NULL,
+NULL,
+11,
+FALSE),
+
+('Royden Charbonneau', 3.8, 'Saint-Priest',
+'Lorem ipsum dolor sit amet...',
+'r.charbonneau@gmail.com',
+NULL,
+NULL,
+12,
+FALSE),
+
+('Leala Dennis', 3.8, 'Chambéry',
+'Lorem ipsum dolor sit amet...',
+'l.dennos@hotmail.fr',
+'https://coiffure-leala-chambery.fr',
+NULL,
+12,
+FALSE),
+
+('C''est suphair', 4.1, 'Romans-sur-Isère',
+'Lorem ipsum dolor sit amet...',
+'sup-hair@gmail.com',
+'https://sup-hair.fr',
+NULL,
+12,
+FALSE),
+
+('Le monde des fleurs', 4.6, 'Annonay',
+'Lorem ipsum dolor sit amet...',
+'contact@le-monde-des-fleurs-annonay.fr',
+'https://le-monde-des-fleurs-annonay.fr',
+NULL,
+13,
+FALSE),
+
+('Valérie Laderoute', 4.5, 'Valence',
+'Lorem ipsum dolor sit amet...',
+'v-laderoute@gmail.com',
+NULL,
+NULL,
+14,
+FALSE),
+
+('CM Graphisme', 4.4, 'Valence',
+'Lorem ipsum dolor sit amet...',
+'contact@cm-graphisme.com',
+'https://cm-graphisme.com',
+NULL,
+15,
+FALSE);

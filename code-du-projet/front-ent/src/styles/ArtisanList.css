@@ -1,0 +1,76 @@
+/* ═══════════════════════════════════════════════════════════════
+   PAGE LISTE DES ARTISANS
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Hero : titre de la catégorie ── */
+.list-hero {
+  background-color: var(--color-light-bg);
+  padding: 1.75rem 0 0;
+}
+
+.list-hero__card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-card);
+  padding: 1.25rem 1.75rem;
+  border: 1px solid var(--color-border);
+}
+
+.list-hero__title {
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  font-weight: 800;
+  color: var(--color-text-dark);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+/* ── Séparateurs latéraux de la grille (comme dans la maquette) ── */
+.artisan-grid {
+  padding: 2rem 0 3rem;
+  background-color: var(--color-light-bg);
+  position: relative;
+}
+
+/* Barres verticales déco gauche/droite sur desktop */
+.artisan-grid .container {
+  position: relative;
+}
+
+.artisan-grid .container::before,
+.artisan-grid .container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--color-border);
+  pointer-events: none;
+}
+
+.artisan-grid .container::before {
+  left: -2px;
+}
+
+.artisan-grid .container::after {
+  right: -2px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 575.98px) {
+  .list-hero {
+    padding: 1rem 0 0;
+  }
+
+  .list-hero__card {
+    padding: 1rem;
+  }
+
+  .artisan-grid {
+    padding: 1.25rem 0 2rem;
+  }
+
+  /* Pas de barres verticales sur mobile */
+  .artisan-grid .container::before,
+  .artisan-grid .container::after {
+    display: none;
+  }
+}

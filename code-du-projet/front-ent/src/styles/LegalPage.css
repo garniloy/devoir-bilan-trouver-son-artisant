@@ -1,0 +1,23 @@
+/* ═══════════════════════════════════════════════════════════════
+   PAGES LÉGALES
+   ═══════════════════════════════════════════════════════════════ */
+
+.legal-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.legal-page__title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.legal-page__placeholder {
+  color: var(--color-text-muted);
+  font-style: italic;
+  font-size: 1rem;
+}

@@ -1,0 +1,79 @@
+/* ═══════════════════════════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════════════════════════ */
+
+.site-footer {
+  background-color: var(--color-light-bg);
+  border-top: 1px solid var(--color-border);
+  padding: 2rem 0 1.75rem;
+  margin-top: auto;
+}
+
+/* ── Adresse ── */
+.footer-address {
+  font-style: normal;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--color-text-dark);
+  margin: 0;
+}
+
+.footer-phone {
+  color: var(--color-text-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-phone:hover {
+  color: var(--color-green);
+  text-decoration: underline;
+}
+
+/* ── Séparateur vertical ── */
+.footer-divider {
+  width: 1px;
+  min-height: 80px;
+  background-color: var(--color-border);
+  align-self: stretch;
+}
+
+/* ── Liste légale ── */
+.footer-legal-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-legal-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.footer-bullet {
+  font-size: 0.55rem;
+  color: var(--color-text-dark);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.footer-legal-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-dark);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.footer-legal-link:hover {
+  color: var(--color-green);
+  text-decoration: underline;
+}
+
+/* ── Mobile ── */
+@media (max-width: 767.98px) {
+  .footer-legal-list {
+    margin-top: 0.5rem;
+  }
+}

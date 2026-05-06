@@ -1,0 +1,76 @@
+/* ═══════════════════════════════════════════════════════════════
+   ARTISAN CARD
+   ═══════════════════════════════════════════════════════════════ */
+
+.artisan-card {
+  background-color: var(--color-dark-navy);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  text-align: center;
+  height: 100%;
+  /* Accessibilité clavier */
+  outline-offset: 3px;
+}
+
+.artisan-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.artisan-card:focus-visible {
+  outline: 3px solid var(--color-green);
+}
+
+/* ── En-tête : fond dark + spécialité ── */
+.artisan-card__header {
+  background-color: var(--color-dark-navy);
+  padding: 0.75rem 1rem 0.6rem;
+  color: var(--color-white);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* ── Corps : fond légèrement plus clair + nom + étoiles ── */
+.artisan-card__body {
+  background-color: var(--color-white-off);
+  border-radius: var(--radius-card);
+  margin: 0 0.75rem 0;
+  padding: 0.75rem 1rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.artisan-card__name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin: 0;
+  line-height: 1.25;
+}
+
+/* ── Pied : localisation ── */
+.artisan-card__footer {
+  background-color: var(--color-dark-navy);
+  padding: 0.65rem 1rem 0.8rem;
+  color: var(--color-white);
+  font-size: 0.95rem;
+}
+
+/* ── Étoiles (StarRating dans la card) ── */
+.artisan-card .star-icon {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+}
+
+.artisan-card .star-filled {
+  color: #f5a623;
+}
